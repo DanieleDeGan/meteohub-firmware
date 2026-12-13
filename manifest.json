@@ -10,12 +10,12 @@
       "data": "2026-12-12 13:23"
     },
     "hub-senza": {
-      "versione": "v93",
-      "numero": 93,
-      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/v93/hub-senza-v93.bin",
-      "byte": 1714768,
-      "sha256": "6814f72a351a11c9fdd5a3ef18cee4ff82631f43d1a90af81d4c1932593854d2",
-      "data": "2026-12-12 13:23"
+      "versione": "v100",
+      "numero": 100,
+      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/v100/hub-senza-v100.bin",
+      "byte": 1751952,
+      "sha256": "30a81925ecef735ae88fccf609c60e07d140e6316359108586197b0c3af21944",
+      "data": "2026-12-13 10:42"
     },
     "meteonode-xiao-c3": {
       "versione": "v32",
