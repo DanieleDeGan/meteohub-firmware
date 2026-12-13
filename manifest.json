@@ -18,13 +18,12 @@
       "data": "2026-12-12 13:23"
     },
     "meteonode-xiao-c3": {
-      "versione": "v31",
-      "numero": 31,
-      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/nodo-v31/meteonode-xiao-c3-v31.bin",
-      "byte": 1242512,
-      "sha256": "483748ceecfe6f4bce034b69e1ef09109a734f46c0d0b21909257eda19e01c87",
-      "data": "2026-12-13 10:07",
-      "prova_rollback": true
+      "versione": "v32",
+      "numero": 32,
+      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/nodo-v32/meteonode-xiao-c3-v32.bin",
+      "byte": 1242400,
+      "sha256": "db90c9bd0d97c26b609f2a4877553aba52ec82ab52ec7c9793fca99d2863853b",
+      "data": "2026-12-13 10:14"
     },
     "meteonode-doit": {
       "versione": "v30",
