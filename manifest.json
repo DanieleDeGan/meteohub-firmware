@@ -2,12 +2,12 @@
   "formato": 1,
   "varianti": {
     "hub-pannello": {
-      "versione": "v93",
-      "numero": 93,
-      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/v93/hub-pannello-v93.bin",
-      "byte": 1795648,
-      "sha256": "25fd06467e11b4deb068c00866072c22aab7016e24fed555cceeeb990b277715",
-      "data": "2026-12-12 13:23"
+      "versione": "v101",
+      "numero": 101,
+      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/v101/hub-pannello-v101.bin",
+      "byte": 1832480,
+      "sha256": "1d9bb15dd2470427c8fdbf19b33852dc0d44362453d86b4394cdab26767ce124",
+      "data": "2026-12-14 07:25"
     },
     "hub-senza": {
       "versione": "v100",
