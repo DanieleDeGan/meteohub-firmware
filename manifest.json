@@ -2,36 +2,36 @@
   "formato": 1,
   "varianti": {
     "hub-pannello": {
-      "versione": "v102",
-      "numero": 102,
-      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/v102/hub-pannello-v102.bin",
-      "byte": 1834880,
-      "sha256": "12197712fc41de16a31b3de0c0ce4ce4e37561aacf81e4e133084df493157a17",
-      "data": "2026-12-15 22:44"
+      "versione": "v103",
+      "numero": 103,
+      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/v103/hub-pannello-v103.bin",
+      "byte": 1834928,
+      "sha256": "730f938c8097e06744d695f0fbe02e55f82b2180536d279259988f43b361a60b",
+      "data": "2026-12-16 08:38"
     },
     "hub-senza": {
-      "versione": "v102",
-      "numero": 102,
-      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/v102/hub-senza-v102.bin",
-      "byte": 1754576,
-      "sha256": "41f1b97fd180931f3e5f38afbae24c6678326f55db0250dc9c5ab49918280b6c",
-      "data": "2026-12-15 22:44"
+      "versione": "v103",
+      "numero": 103,
+      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/v103/hub-senza-v103.bin",
+      "byte": 1754608,
+      "sha256": "bb82cfd82c3fb428b8f9892269a4a2385ed9a9f86ba35ac2e97d6e8424a81869",
+      "data": "2026-12-16 08:38"
     },
     "meteonode-xiao-c3": {
-      "versione": "v33",
-      "numero": 33,
-      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/nodo-v33/meteonode-xiao-c3-v33.bin",
+      "versione": "v34",
+      "numero": 34,
+      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/nodo-v34/meteonode-xiao-c3-v34.bin",
       "byte": 1243808,
-      "sha256": "4edad9cb047506cc35eebe6122fe658960a09be36a26a6e3762a23143a2d8bec",
-      "data": "2026-12-15 22:44"
+      "sha256": "334db9136843b0c090561312e0a8c64cd1a0809eb0c9998d1af6c16d11848f2c",
+      "data": "2026-12-16 08:38"
     },
     "meteonode-doit": {
-      "versione": "v33",
-      "numero": 33,
-      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/nodo-v33/meteonode-doit-v33.bin",
+      "versione": "v34",
+      "numero": 34,
+      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/nodo-v34/meteonode-doit-v34.bin",
       "byte": 1190000,
-      "sha256": "ecc56134db746442c7165094fc699b18682e572d69c2ce7a4ce5cd0fb20e8e8d",
-      "data": "2026-12-15 22:44"
+      "sha256": "3b2f5447752f2bdef84e59c21aa8312903b4c4e1e8f000ac8aab10ea33d84a47",
+      "data": "2026-12-16 08:38"
     }
   }
 }
