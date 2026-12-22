@@ -2,20 +2,20 @@
   "formato": 1,
   "varianti": {
     "hub-pannello": {
-      "versione": "v105",
-      "numero": 105,
-      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/v105/hub-pannello-v105.bin",
-      "byte": 1852736,
-      "sha256": "d8a604239fd58060ffb326047594d4dad9ae1751c2e366ebdf66c2d4ca05a2f9",
-      "data": "2026-12-22 10:27"
+      "versione": "v106",
+      "numero": 106,
+      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/v106/hub-pannello-v106.bin",
+      "byte": 1853280,
+      "sha256": "e00064060171c5c8127fe756d199cc464ef3f47443c7ba40044e5383f995f9e5",
+      "data": "2026-12-22 11:29"
     },
     "hub-senza": {
-      "versione": "v105",
-      "numero": 105,
-      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/v105/hub-senza-v105.bin",
-      "byte": 1772384,
-      "sha256": "12e72d758136815a9639e129c076fad16a577323a12416f3fa3e6c69c32549c4",
-      "data": "2026-12-22 10:27"
+      "versione": "v106",
+      "numero": 106,
+      "url": "https://github.com/DanieleDeGan/meteohub-firmware/releases/download/v106/hub-senza-v106.bin",
+      "byte": 1772768,
+      "sha256": "af516dfd6ad5926894e16a73c9507c73db05fd880484f39463edbec14a24a631",
+      "data": "2026-12-22 11:29"
     },
     "meteonode-xiao-c3": {
       "versione": "v35",
